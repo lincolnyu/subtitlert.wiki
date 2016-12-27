@@ -1,0 +1,3 @@
+This is kind of a workaround software solution for Windows RT where prevailing players are unable to recognize such subtitle formats as SRT and it works as an app typically snapped side by side with the player and scrolls the subtitle file according the time when the video plays allowing the user to manually adjust the synchronization at any time.
+
+The app is now published on Windows Store at http://apps.microsoft.com/webpdp/app/61106f5e-fe4a-413e-bcad-ac5671155f11
